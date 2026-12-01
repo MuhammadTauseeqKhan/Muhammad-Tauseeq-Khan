@@ -77,3 +77,4 @@ Passionate about building AI-powered solutions, developing practical software, d
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:a78bfa,100:0f0c29&section=footer" width="100%" />
 
 </div>
+#lets  go
